@@ -9,7 +9,7 @@
      本番では下記 LINE_URL を実際の LINE 追加 URL に変更してください。
      例) "https://lin.ee/xxxxxxx"
      ---------------------------------------------------------- */
-  var LINE_URL = "https://lin.ee/rXwNunK"; // LINE 公式アカウント追加 URL
+  var LINE_URL = "https://liff.line.me/2012669965-iNXaGVy3?inflow_code=JOAPF3"; // LINE 公式アカウント追加 URL
 
   if (LINE_URL) {
     document.querySelectorAll(".js-line").forEach(function (el) {
